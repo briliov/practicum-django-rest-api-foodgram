@@ -12,7 +12,7 @@
     </td>
   </tr>
   <tr>
-    <td width="220"><b>APIs & Auth</b></td>
+    <td width="220"><b>APIs & Integrations</b></td>
     <td>
       <a href="https://github.com/briliov?tab=repositories&topic=jwt"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jwt.svg" alt="JWT" vspace="4" hspace="3"></a>
       <a href="https://github.com/briliov?tab=repositories&topic=postman"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postman.svg" alt="POSTMAN" vspace="4" hspace="3"></a>
@@ -25,7 +25,7 @@
     </td>
   </tr>
   <tr>
-    <td width="220"><b>Data & Automation</b></td>
+    <td width="220"><b>Data & Scripting</b></td>
     <td>
       <a href="https://github.com/briliov?tab=repositories&topic=powershell"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/powershell.svg" alt="POWERSHELL" vspace="4" hspace="3"></a>
     </td>
