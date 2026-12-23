@@ -1,41 +1,55 @@
 # Foodgram
 
 <!-- TECH_STACK:START -->
-<h4>Backend</h4>
-<p>
-  <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=djangorest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/djangorest.svg" alt="DRF" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" vspace="4" hspace="3"></a>
-</p>
-<h4>Frontend</h4>
-<p>
-  <a href="https://github.com/briliov?tab=repositories&topic=nodejs"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/nodejs.svg" alt="NODEJS" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=css"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/css.svg" alt="CSS" vspace="4" hspace="3"></a>
-</p>
-<h4>Databases</h4>
-<p>
-  <a href="https://github.com/briliov?tab=repositories&topic=postgresql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postgresql.svg" alt="POSTGRESQL" vspace="4" hspace="3"></a>
-</p>
-<h4>API & Docs</h4>
-<p>
-  <a href="https://github.com/briliov?tab=repositories&topic=jwt"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jwt.svg" alt="JWT" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=postman"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postman.svg" alt="POSTMAN" vspace="4" hspace="3"></a>
-</p>
-<h4>DevOps</h4>
-<p>
-  <a href="https://github.com/briliov?tab=repositories&topic=nginx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/nginx.svg" alt="NGINX" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=docker"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/docker.svg" alt="DOCKER" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB ACTIONS" vspace="4" hspace="3"></a>
-</p>
-<h4>Tools & Ecosystem</h4>
-<p>
-  <a href="https://github.com/briliov?tab=repositories&topic=ruff"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/ruff.svg" alt="RUFF" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=powershell"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/powershell.svg" alt="POWERSHELL" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=git"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/git.svg" alt="GIT" vspace="4" hspace="3"></a>
-  <a href="https://github.com/briliov?tab=repositories&topic=react"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/react.svg" alt="REACT" vspace="4" hspace="3"></a>
-</p>
+<table>
+  <tr>
+    <td width="220"><b>Backend</b></td>
+    <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=python"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/python.svg" alt="PYTHON" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=django"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/django.svg" alt="DJANGO" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=djangorest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/djangorest.svg" alt="DRF" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=pytest"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/pytest.svg" alt="PYTEST" vspace="4" hspace="3"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="220"><b>Frontend</b></td>
+    <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=nodejs"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/nodejs.svg" alt="NODEJS" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=css"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/css.svg" alt="CSS" vspace="4" hspace="3"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="220"><b>Databases</b></td>
+    <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=postgresql"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postgresql.svg" alt="POSTGRESQL" vspace="4" hspace="3"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="220"><b>API & Docs</b></td>
+    <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=jwt"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/jwt.svg" alt="JWT" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=postman"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/postman.svg" alt="POSTMAN" vspace="4" hspace="3"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="220"><b>DevOps</b></td>
+    <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=nginx"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/nginx.svg" alt="NGINX" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=docker"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/docker.svg" alt="DOCKER" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=github-actions"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/github-actions.svg" alt="GITHUB ACTIONS" vspace="4" hspace="3"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="220"><b>Tools & Ecosystem</b></td>
+    <td>
+      <a href="https://github.com/briliov?tab=repositories&topic=ruff"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/ruff.svg" alt="RUFF" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=markdown"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/markdown.svg" alt="MARKDOWN" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=powershell"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/powershell.svg" alt="POWERSHELL" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=git"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/git.svg" alt="GIT" vspace="4" hspace="3"></a>
+      <a href="https://github.com/briliov?tab=repositories&topic=react"><img src="https://raw.githubusercontent.com/briliov/gh-readme-hub/master/assets/badges/react.svg" alt="REACT" vspace="4" hspace="3"></a>
+    </td>
+  </tr>
+</table>
 <!-- TECH_STACK:END -->
 
 
